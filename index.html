@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кофейня "Зерно" | Лучший кофе в городе</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Иконки соцсетей -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- 4. Навигационное меню -->
+    <nav class="navbar">
+        <div class="logo"><i class="fas fa-mug-hot"></i> Кофейня "Зерно"</div>
+        <ul class="nav-links">
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#menu">Меню</a></li>
+            <li><a href="#gallery">Галерея</a></li>
+            <li><a href="#contact">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <!-- Главный экран -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Ваш идеальный кофе
+начинается здесь</h1>
+            <p>Обжарка собственного производства, уютная атмосфера и свежая выпечка каждый день.</p>
+            <a href="#contact" class="btn">Забронировать столик</a>
+        </div>
+    </header>
+
+    <!-- Раздел О нас (Текст > 300 символов) -->
+    <section id="about" class="section">
+        <h2>О нашей кофейне</h2>
+        <p class="text-content">
+            Добро пожаловать в кофейню "Зерно" — место, где каждый найдет свой идеальный вкус. 
+            Мы начали свой путь с небольшой идеи: создать пространство, в котором люди смогут отвлечься от городской суеты, 
+            насладиться ароматным кофе и провести время с пользой. Наши бариста — настоящие профессионалы, 
+            которые знают всё о зернах, помоле и экстракции. Мы работаем только с лучшими поставщиками арабики 
+            и обжариваем зерна небольшими партиями, чтобы сохранить максимум вкуса и аромата. 
+            Помимо классических напитков, у нас есть авторские сезонные латте и свежая выпечка собственного производства. 
+            Приходите поработать за ноутбуком, встретиться с друзьями или просто почитать книгу в нашем уютном зале!
+        </p>
+    </section>
+
+    <!-- Меню -->
+    <section id="menu" class="section bg-light">
+        <h2>Наше меню</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <h3>Капучино</h3>
+                <p>Классический эспрессо с нежной молочной пенкой</p>
+                <span class="price">250 ₽</span>
+            </div>
+            <div class="menu-item">
+                <h3>Раф ванильный</h3>
+                <p>Сливки, эспрессо и натуральная ваниль</p>
+                <span class="price">300 ₽</span>
+            </div>
+            <div class="menu-item">
+                <h3>Круассан с миндалем</h3>
+                <p>Свежая выпечка по французскому рецепту</p>
+                <span class="price">180 ₽</span>
+            </div>
+            <div class="menu-item">
+                <h3>Фильтр-кофе</h3>
+                <p>Альтернатива для ценителей чистого вкуса</p>
+                <span class="price">220 ₽</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Галерея изображений (сетка CSS Grid) -->
+    <section id="gallery" class="section">
+        <h2>Атмосфера нашей кофейни</h2>
+       <div class="grid-container">
+    <div class="grid-item"><img src="67.jpg" alt="Чашка кофе"></div>
+    <div class="grid-item"><img src="baristf.jpg" alt="Бариста за работой"></div>
+    <div class="grid-item"><img src="interior.jpg" alt="Интерьер кофейни"></div>
+    <div class="grid-item"><img src="coffee1.jpg" alt="Зерна кофе"></div>
+</div>
+    </section>
+
+    <!-- 6. Форма обратной связи -->
+    <section id="contact" class="section bg-light">
+        <h2>Свяжитесь с нами</h2>
+        <p>Забронируйте столик или задайте вопрос:</p>
+        <form id="contactForm" class="contact-form">
+            <div class="form-group">
+                <label for="name">Ваше имя:</label>
+                <input type="text" id="name" name="name" required placeholder="Иван">
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required placeholder="ivan@mail.ru">
+            </div>
+            <div class="form-group">
+                <label for="message">Сообщение:</label>
+                <textarea id="message" name="message" rows="4" required placeholder="На сколько человек бронировать столик?"></textarea>
+            </div>
+            <button type="submit" id="submitBtn">Отправить заявку</button>
+            <p id="formMessage"></p>
+        </form>
+    </section>
+
+    <!-- 7. Футер сайта -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; <span id="year"></span> Кофейня "Зерно". Все права защищены.</p>
+            
+            <div class="socials">
+                <a href="https://vk.com" target="_blank"><i class="fab fa-vk"></i></a>
+                <a href="https://t.me" target="_blank"><i class="fab fa-telegram"></i></a>
+                <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+
+            <div class="contacts">
+                <!-- Кликабельный телефон и почта (требование задания) -->
+                <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+                <a href="mailto:hello@zerno-coffee.ru">hello@zerno-coffee.ru</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
